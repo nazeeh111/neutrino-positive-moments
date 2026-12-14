@@ -30,6 +30,15 @@ The evaluator reports `branch: endpoint` and the exact squared maximum `1333/300
 
 The complete finite-band result assumes both positive species share moments **`(N, 0, Q)`**: equal mass, zero axial flux and equal second angular moment. It maximizes over compatible positive angular measures, every real frequency part and the supplied wave-number band. Endpoint, cubic-root and plateau regimes have explicit attaining completions; stable corners are handled separately.
 
+To check a received report against your own inputs, run this separate reader. It compares the maximum to a rational growth threshold, even inside the reported interval.
+
+```sh
+python3 -I -S -B -O verify_band.py docs/presentation/evaluator.json \
+  --mass 1 --second 1/3 --kmax 1/1000 --threshold 1/50
+```
+
+Here the maximum is **above** 1/50. At least one compatible completion exceeds this value. [Try exact equality inside a three-bit interval](VERIFY_BAND.md) or omit the threshold to check the enclosure alone.
+
 [Written finite-band proof](finite-k-transition-audit.md) · [Separate geometric checker](independent_full_band_check.py) · [Recorded independent review](independent-full-band-review.md)
 
 ## Choose the question

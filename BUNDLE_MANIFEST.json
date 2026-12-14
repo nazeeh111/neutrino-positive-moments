@@ -7,8 +7,8 @@
       "bytes": 93
     },
     ".github/workflows/verify.yml": {
-      "sha256": "6e88f312dd78fd6d52a5a7dcf6f735b1cbb581f52457e55a1995af1c3add6c40",
-      "bytes": 2912
+      "sha256": "b199278334aaf11cf87d7e903036153a783a4103cd2e7574275128a2a62e0430",
+      "bytes": 3044
     },
     ".gitignore": {
       "sha256": "5f0ebe68453360e278dfef71bf41e6abb9fa7eb0b8a94f95bb2165c6676500a2",
@@ -63,8 +63,8 @@
       "bytes": 2365
     },
     "README.md": {
-      "sha256": "d39a0f1249c48bc5f6ce5ce3207806274f24b8cfe7fd64b1a56150f2ee910e83",
-      "bytes": 6244
+      "sha256": "ea70ada5cc04d52feff3e255585246a39b551a3733a9b046d1920d5b884bc28e",
+      "bytes": 6759
     },
     "RESEARCH_GUIDE.md": {
       "sha256": "bc1fd57e1bae452fc8e94545a116fc942e4d0397455b1b48879ad6146a2ffb09",
@@ -921,6 +921,18 @@
     "verify_recipient.py": {
       "sha256": "2d4eefcc536e988abf6687d1c26838fa71f60bd65126babbd078532251e72854",
       "bytes": 8497
+    },
+    "VERIFY_BAND.md": {
+      "sha256": "2148a3ddaa5b4658fffa7f3ea499bcbec3a18e718347988864ff922b53f057cb",
+      "bytes": 4860
+    },
+    "verify_band.py": {
+      "sha256": "d27f249b1896f88340c12a03d0c6384265e69f72e25036b9a9ee3ac26e89f673",
+      "bytes": 6771
+    },
+    "test_verify_band.py": {
+      "sha256": "444001c52b8e231fc731e637cda70c91e6dae11149699658c401583bd944042b",
+      "bytes": 5154
     }
   },
   "presentation_update": {
